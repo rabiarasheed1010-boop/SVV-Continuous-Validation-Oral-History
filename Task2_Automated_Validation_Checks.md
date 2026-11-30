@@ -29,4 +29,3 @@ The Actual result and Pass/Fail columns are intentionally marked **Pending** bec
 - Write **Fail** if it does not.
 - Keep **Pending** only for checks that have not yet been executed.
 
-A test should not be marked Pass merely because it has been designed.
