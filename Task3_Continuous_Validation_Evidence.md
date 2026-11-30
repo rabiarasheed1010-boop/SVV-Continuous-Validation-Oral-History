@@ -32,6 +32,3 @@ The following is an example format. The values must be filled using the real CI 
 - Preserve application and test logs for failed checks.
 - Keep the commit SHA with every pipeline report.
 - Retain evidence according to the organization's project and audit requirements.
-
-## Conclusion
-Continuous validation evidence provides a record of software quality after every code change. It helps developers find defects early, confirms whether quality criteria are met, and allows the organization to track the quality of each software version.
