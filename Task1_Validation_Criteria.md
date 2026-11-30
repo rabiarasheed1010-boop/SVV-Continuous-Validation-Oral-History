@@ -13,7 +13,3 @@ The following criteria are measurable and relate directly to the problems descri
 | Usability | Check whether users receive clear messages when required information is missing or permission is not approved. | The system displays understandable messages explaining the problem and what the user needs to correct. |
 | Security | Check that an ordinary public user cannot change publication permissions or access restricted interview records. | Unauthorized requests are denied, and restricted information is not disclosed. |
 
-## Notes
-- The 2-second search limit and 10,000-record dataset are proposed measurable targets for this lab. The organization should confirm them according to its actual needs and test environment.
-- The reliability target of 100 iterations is also a proposed test target.
-- Critical code-quality issues should block the pipeline until they are corrected.
